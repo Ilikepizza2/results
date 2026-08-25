@@ -1,0 +1,8 @@
+arm,cache_len,cache_pos_ids,target_abs_pos,first_query_pos_id,last_query_pos_id,query_minus_target,start_pos_id_arg,assertion_first_q_eq_cache_len,status
+iso,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+dr,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+norm_rescaled,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+summary_pfx,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+hybrid_mid,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+hybrid_early_mid,217,"[0, 1, 2, 3, 4]...[212, 213, 214, 215, 216]",201,217,240,39,None,True,PASS
+ceiling,524,"[0, 1, 2, 3, 4]...[519, 520, 521, 522, 523]",201,524,547,346,None,True,PASS

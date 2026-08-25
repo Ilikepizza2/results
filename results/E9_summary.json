@@ -1,0 +1,18 @@
+{
+  "experiment": "E9",
+  "n_chunks": 10,
+  "n_queries_per_chunk": 20,
+  "seed": 42,
+  "wall_time_s": 69762.09750652313,
+  "control_passed": true,
+  "control_value": "Cross-query stability computed across 200 chunk-query pairs",
+  "summary": {
+    "mean_pairwise_jaccard_marginal": 0.36743568902210844,
+    "std_pairwise_jaccard_marginal": 0.05638296927911445,
+    "mean_jaccard_marginal_vs_delta": 0.08735669823522992,
+    "mean_jaccard_marginal_vs_epic": 0.06218787482858672,
+    "mean_pairwise_jaccard_greedy_5chunks": 0.34412948757769696,
+    "mean_jaccard_greedy_vs_delta_5chunks": 0.12767559118259894,
+    "mean_jaccard_greedy_vs_epic_5chunks": 0.1304126375663639
+  }
+}

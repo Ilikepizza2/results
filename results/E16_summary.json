@@ -1,0 +1,109 @@
+{
+  "experiment": "E16",
+  "seed": 42,
+  "wall_time_s": 1243.730809211731,
+  "cache_overhead_pct": 0.006975446428571428,
+  "in_domain_mass_gated": {
+    "1": {
+      "mean_kl": 0.09234124600887299,
+      "ci_95": [
+        0.08363642435893416,
+        0.10238155518099665
+      ],
+      "fraction_of_achievable_greedy": 0.47715614477155405,
+      "fraction_of_achievable_marginal": 0.5083005105214046
+    },
+    "2": {
+      "mean_kl": 0.09018348313868046,
+      "ci_95": [
+        0.0816098615117371,
+        0.10000545719079673
+      ],
+      "fraction_of_achievable_greedy": 0.44454921907440753,
+      "fraction_of_achievable_marginal": 0.47209460230899986
+    },
+    "5": {
+      "mean_kl": 0.0874373658746481,
+      "ci_95": [
+        0.07916520759649576,
+        0.09727522375807164
+      ],
+      "fraction_of_achievable_greedy": 0.41745169418686806,
+      "fraction_of_achievable_marginal": 0.4444762449923767
+    },
+    "10": {
+      "mean_kl": 0.07937006078660488,
+      "ci_95": [
+        0.07140802974626423,
+        0.08898157097958027
+      ],
+      "fraction_of_achievable_greedy": null,
+      "fraction_of_achievable_marginal": 0.49701722283532423
+    },
+    "20": {
+      "mean_kl": 0.06781215533614159,
+      "ci_95": [
+        0.05926495026517659,
+        0.07812438813596964
+      ],
+      "fraction_of_achievable_greedy": null,
+      "fraction_of_achievable_marginal": 0.5855266199201901
+    },
+    "50": {
+      "mean_kl": 0.030833302028477193,
+      "ci_95": [
+        0.024910611403174698,
+        0.03737505296384916
+      ],
+      "fraction_of_achievable_greedy": null,
+      "fraction_of_achievable_marginal": 0.9095355229364576
+    }
+  },
+  "post_sink_mass_gated": {
+    "1": {
+      "mean_kl": 0.08930333852767944,
+      "ci_95": [
+        0.08074377365410328,
+        0.09912823265232146
+      ],
+      "fraction_of_achievable_greedy": 0.06793513106709675,
+      "fraction_of_achievable_marginal": 0.074202115977304
+    },
+    "2": {
+      "mean_kl": 0.08782505385577678,
+      "ci_95": [
+        0.07948637456633151,
+        0.0974499996099621
+      ],
+      "fraction_of_achievable_greedy": 0.08170224815619427,
+      "fraction_of_achievable_marginal": 0.09002486113972293
+    },
+    "5": {
+      "mean_kl": 0.08579564549028873,
+      "ci_95": [
+        0.07738330991566182,
+        0.09576039849221706
+      ],
+      "fraction_of_achievable_greedy": 0.09684904102148938,
+      "fraction_of_achievable_marginal": 0.10704546758994489
+    },
+    "10": {
+      "mean_kl": 0.07721751883625984,
+      "ci_95": [
+        0.06930963591113687,
+        0.08680298086442054
+      ],
+      "fraction_of_achievable_greedy": null,
+      "fraction_of_achievable_marginal": 0.21823921907908722
+    },
+    "20": {
+      "mean_kl": 0.06697147961705924,
+      "ci_95": [
+        0.05823309490643442,
+        0.07750930018629877
+      ],
+      "fraction_of_achievable_greedy": null,
+      "fraction_of_achievable_marginal": 0.344190272254816
+    }
+  }
+}

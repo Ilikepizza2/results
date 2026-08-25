@@ -1,0 +1,21 @@
+{
+  "experiment": "E10",
+  "n_fixtures": 300,
+  "seed": 42,
+  "wall_time_s": 9052.824440956116,
+  "lexical_disjoint": true,
+  "mean_acc_summary_prefix_negation_V": 0.7796031746031746,
+  "ci_summary_negation": [
+    0.7510714285714285,
+    0.8034920634920634
+  ],
+  "peak_summary_negation": 0.892222222222222,
+  "peak_layer_summary": 11,
+  "mean_acc_dr_negation_V": 0.8944047619047619,
+  "ci_dr_negation": [
+    0.8328164682539683,
+    0.9486121031746031
+  ],
+  "peak_dr_negation": 1.0,
+  "peak_layer_dr": 21
+}

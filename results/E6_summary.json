@@ -1,0 +1,914 @@
+{
+  "experiment": "E6",
+  "n_fixtures": 50,
+  "seed": 42,
+  "wall_time_s": 9975.000981330872,
+  "control_passed": true,
+  "control_value": "Attention distributions measured across 4 arms, 28 layers, 12 heads",
+  "arms": {
+    "iso": {
+      "L00": {
+        "mean_mass_target": 0.0011503343983707958,
+        "mean_mass_window": 0.013545887880739607,
+        "mean_mass_sink": 0.0006592996071961877,
+        "mean_entropy": 1.9304116045581274,
+        "mean_max_mass": 0.5408594454079867,
+        "mean_disambig_mass": 0.0
+      },
+      "L01": {
+        "mean_mass_target": 0.0033697345344550437,
+        "mean_mass_window": 0.012762206979241455,
+        "mean_mass_sink": 0.00935236428116923,
+        "mean_entropy": 2.8355042043328287,
+        "mean_max_mass": 0.33135240751629075,
+        "mean_disambig_mass": 0.0
+      },
+      "L02": {
+        "mean_mass_target": 0.0013931470155193893,
+        "mean_mass_window": 0.00545471422564636,
+        "mean_mass_sink": 0.4904062103976806,
+        "mean_entropy": 1.900099951326847,
+        "mean_max_mass": 0.4918198954562346,
+        "mean_disambig_mass": 0.0
+      },
+      "L03": {
+        "mean_mass_target": 0.0017855070981795506,
+        "mean_mass_window": 0.009566318992995851,
+        "mean_mass_sink": 0.4191013659785191,
+        "mean_entropy": 2.1289079149564105,
+        "mean_max_mass": 0.4534565688172976,
+        "mean_disambig_mass": 0.0
+      },
+      "L04": {
+        "mean_mass_target": 0.0013037470346534974,
+        "mean_mass_window": 0.009198217702238859,
+        "mean_mass_sink": 0.5374139817555745,
+        "mean_entropy": 1.8802040263886253,
+        "mean_max_mass": 0.5368718835214774,
+        "mean_disambig_mass": 0.0
+      },
+      "L05": {
+        "mean_mass_target": 0.0006702076688888248,
+        "mean_mass_window": 0.005162183870574022,
+        "mean_mass_sink": 0.4106593712915977,
+        "mean_entropy": 2.072742471297582,
+        "mean_max_mass": 0.4431901863714059,
+        "mean_disambig_mass": 0.0
+      },
+      "L06": {
+        "mean_mass_target": 0.00033022880635719,
+        "mean_mass_window": 0.0020119245332919414,
+        "mean_mass_sink": 0.5069587154810627,
+        "mean_entropy": 1.4713490340858697,
+        "mean_max_mass": 0.5690882083276908,
+        "mean_disambig_mass": 0.0
+      },
+      "L07": {
+        "mean_mass_target": 0.001287413525652236,
+        "mean_mass_window": 0.0071355147003557325,
+        "mean_mass_sink": 0.2514266567894568,
+        "mean_entropy": 2.2275701997677486,
+        "mean_max_mass": 0.39227035760879514,
+        "mean_disambig_mass": 0.0
+      },
+      "L08": {
+        "mean_mass_target": 0.0005481706750876277,
+        "mean_mass_window": 0.004701306861991507,
+        "mean_mass_sink": 0.4782831495379408,
+        "mean_entropy": 1.7491026049852372,
+        "mean_max_mass": 0.5113693575312694,
+        "mean_disambig_mass": 0.0
+      },
+      "L09": {
+        "mean_mass_target": 0.0003435020199488766,
+        "mean_mass_window": 0.002865624577352719,
+        "mean_mass_sink": 0.41502735119313,
+        "mean_entropy": 1.8317856641610464,
+        "mean_max_mass": 0.46493174508213997,
+        "mean_disambig_mass": 0.0
+      },
+      "L10": {
+        "mean_mass_target": 0.0005225395642664073,
+        "mean_mass_window": 0.004101947112818986,
+        "mean_mass_sink": 0.38833688433864155,
+        "mean_entropy": 1.6974368546406429,
+        "mean_max_mass": 0.5598014007508755,
+        "mean_disambig_mass": 0.0
+      },
+      "L11": {
+        "mean_mass_target": 0.0007466788344148748,
+        "mean_mass_window": 0.00658037991558255,
+        "mean_mass_sink": 0.34643299189706644,
+        "mean_entropy": 1.791206774065892,
+        "mean_max_mass": 0.4775695020953814,
+        "mean_disambig_mass": 0.0
+      },
+      "L12": {
+        "mean_mass_target": 0.0003398787662834716,
+        "mean_mass_window": 0.003290977940420513,
+        "mean_mass_sink": 0.5549000325798988,
+        "mean_entropy": 1.6247170280913512,
+        "mean_max_mass": 0.5555420519163211,
+        "mean_disambig_mass": 0.0
+      },
+      "L13": {
+        "mean_mass_target": 0.0003564592031928271,
+        "mean_mass_window": 0.0020560125672909636,
+        "mean_mass_sink": 0.463320591027538,
+        "mean_entropy": 1.6663965940475465,
+        "mean_max_mass": 0.5156911642104387,
+        "mean_disambig_mass": 0.0
+      },
+      "L14": {
+        "mean_mass_target": 0.0010060838325806642,
+        "mean_mass_window": 0.0017715358275760924,
+        "mean_mass_sink": 0.633944023301204,
+        "mean_entropy": 1.1828457101434469,
+        "mean_max_mass": 0.638890884121259,
+        "mean_disambig_mass": 0.0
+      },
+      "L15": {
+        "mean_mass_target": 0.001080414118955198,
+        "mean_mass_window": 0.005851783231043964,
+        "mean_mass_sink": 0.3520783119103379,
+        "mean_entropy": 1.7661897323074907,
+        "mean_max_mass": 0.5322930262982846,
+        "mean_disambig_mass": 0.0
+      },
+      "L16": {
+        "mean_mass_target": 0.0014015013445156418,
+        "mean_mass_window": 0.012307987059951604,
+        "mean_mass_sink": 0.3250606257095933,
+        "mean_entropy": 2.126264210542043,
+        "mean_max_mass": 0.41421668261289596,
+        "mean_disambig_mass": 0.0
+      },
+      "L17": {
+        "mean_mass_target": 0.003151502518815808,
+        "mean_mass_window": 0.011048144599687173,
+        "mean_mass_sink": 0.3898471173861374,
+        "mean_entropy": 2.116274649699529,
+        "mean_max_mass": 0.4507125653823217,
+        "mean_disambig_mass": 0.0
+      },
+      "L18": {
+        "mean_mass_target": 0.0012726322895377962,
+        "mean_mass_window": 0.007008426764938728,
+        "mean_mass_sink": 0.16797732080022493,
+        "mean_entropy": 2.169763387044271,
+        "mean_max_mass": 0.3815208571900924,
+        "mean_disambig_mass": 0.0
+      },
+      "L19": {
+        "mean_mass_target": 0.0012036079681297452,
+        "mean_mass_window": 0.004023018210027658,
+        "mean_mass_sink": 0.43616758653894067,
+        "mean_entropy": 1.5871992777784665,
+        "mean_max_mass": 0.5778360821555059,
+        "mean_disambig_mass": 0.0
+      },
+      "L20": {
+        "mean_mass_target": 0.002067021483467215,
+        "mean_mass_window": 0.013290443895518061,
+        "mean_mass_sink": 0.3486752870368461,
+        "mean_entropy": 1.938272202014923,
+        "mean_max_mass": 0.5061660450200239,
+        "mean_disambig_mass": 0.0
+      },
+      "L21": {
+        "mean_mass_target": 0.0017761030874256297,
+        "mean_mass_window": 0.012427441616988897,
+        "mean_mass_sink": 0.31147708472951,
+        "mean_entropy": 2.180959058304628,
+        "mean_max_mass": 0.4320071388656894,
+        "mean_disambig_mass": 0.0
+      },
+      "L22": {
+        "mean_mass_target": 0.0005901976542031187,
+        "mean_mass_window": 0.004514768711380081,
+        "mean_mass_sink": 0.2917934461714079,
+        "mean_entropy": 1.7252399231493474,
+        "mean_max_mass": 0.5173144353677829,
+        "mean_disambig_mass": 0.0
+      },
+      "L23": {
+        "mean_mass_target": 0.0015019309606206358,
+        "mean_mass_window": 0.006384803038648291,
+        "mean_mass_sink": 0.5302254245430231,
+        "mean_entropy": 1.5848834218581518,
+        "mean_max_mass": 0.5981812100609144,
+        "mean_disambig_mass": 0.0
+      },
+      "L24": {
+        "mean_mass_target": 0.000977091384659919,
+        "mean_mass_window": 0.004161526011812384,
+        "mean_mass_sink": 0.5947565242275595,
+        "mean_entropy": 1.49350621620814,
+        "mean_max_mass": 0.6138621597240369,
+        "mean_disambig_mass": 0.0
+      },
+      "L25": {
+        "mean_mass_target": 0.0005225651515837626,
+        "mean_mass_window": 0.006151693486632818,
+        "mean_mass_sink": 0.6688593140834321,
+        "mean_entropy": 1.2272607152163983,
+        "mean_max_mass": 0.7430038678149382,
+        "mean_disambig_mass": 0.0
+      },
+      "L26": {
+        "mean_mass_target": 0.0014531860140990223,
+        "mean_mass_window": 0.008774042265140452,
+        "mean_mass_sink": 0.5124836413065592,
+        "mean_entropy": 2.0957088669141135,
+        "mean_max_mass": 0.5117588941752911,
+        "mean_disambig_mass": 0.0
+      },
+      "L27": {
+        "mean_mass_target": 0.0030036796043744593,
+        "mean_mass_window": 0.015676600622246042,
+        "mean_mass_sink": 0.011149942978518084,
+        "mean_entropy": 3.042641323606173,
+        "mean_max_mass": 0.18974159029622872,
+        "mean_disambig_mass": 0.0
+      }
+    },
+    "dr_all_layers": {
+      "L00": {
+        "mean_mass_target": 0.0011503350144339464,
+        "mean_mass_window": 0.013545769350288178,
+        "mean_mass_sink": 0.0006592994338954582,
+        "mean_entropy": 1.9304113256722728,
+        "mean_max_mass": 0.5408589570162197,
+        "mean_disambig_mass": 0.0
+      },
+      "L01": {
+        "mean_mass_target": 0.003244061611392984,
+        "mean_mass_window": 0.012507578588847537,
+        "mean_mass_sink": 0.0019650278383051044,
+        "mean_entropy": 2.75260293930769,
+        "mean_max_mass": 0.3377601408089201,
+        "mean_disambig_mass": 0.0
+      },
+      "L02": {
+        "mean_mass_target": 0.0025263607673150544,
+        "mean_mass_window": 0.009062709659204604,
+        "mean_mass_sink": 0.0013762040352889927,
+        "mean_entropy": 2.4016351638237636,
+        "mean_max_mass": 0.36431157117088636,
+        "mean_disambig_mass": 0.0
+      },
+      "L03": {
+        "mean_mass_target": 0.0018948398859250423,
+        "mean_mass_window": 0.011410147331747188,
+        "mean_mass_sink": 0.0007943951014206263,
+        "mean_entropy": 2.281089202364286,
+        "mean_max_mass": 0.3280816106001536,
+        "mean_disambig_mass": 0.0
+      },
+      "L04": {
+        "mean_mass_target": 0.0012198371930518684,
+        "mean_mass_window": 0.01149624332224145,
+        "mean_mass_sink": 0.001176322944053633,
+        "mean_entropy": 2.0061793884634973,
+        "mean_max_mass": 0.4334498974184195,
+        "mean_disambig_mass": 0.0
+      },
+      "L05": {
+        "mean_mass_target": 0.00035659925930132085,
+        "mean_mass_window": 0.004543237849007958,
+        "mean_mass_sink": 0.0006884337279788635,
+        "mean_entropy": 2.0108914425969124,
+        "mean_max_mass": 0.3862497579554717,
+        "mean_disambig_mass": 0.0
+      },
+      "L06": {
+        "mean_mass_target": 0.000186348637068342,
+        "mean_mass_window": 0.0011627346036993914,
+        "mean_mass_sink": 0.00028934465514254934,
+        "mean_entropy": 1.5028305863340696,
+        "mean_max_mass": 0.5180654794722795,
+        "mean_disambig_mass": 0.0
+      },
+      "L07": {
+        "mean_mass_target": 0.0006348379884677513,
+        "mean_mass_window": 0.002121474743154555,
+        "mean_mass_sink": 4.601840174239813e-05,
+        "mean_entropy": 1.6354396247987946,
+        "mean_max_mass": 0.47837794301410513,
+        "mean_disambig_mass": 0.0
+      },
+      "L08": {
+        "mean_mass_target": 0.0002731660136367081,
+        "mean_mass_window": 0.0010380789621858158,
+        "mean_mass_sink": 9.520216947264137e-05,
+        "mean_entropy": 1.4862219262029976,
+        "mean_max_mass": 0.4832199560850859,
+        "mean_disambig_mass": 0.0
+      },
+      "L09": {
+        "mean_mass_target": 0.0010583574571132223,
+        "mean_mass_window": 0.0051850985181711925,
+        "mean_mass_sink": 0.0005148223973649705,
+        "mean_entropy": 2.076842864751816,
+        "mean_max_mass": 0.3269527434185147,
+        "mean_disambig_mass": 0.0
+      },
+      "L10": {
+        "mean_mass_target": 0.00012737058044815324,
+        "mean_mass_window": 0.0010913597291050791,
+        "mean_mass_sink": 0.0006715512493157879,
+        "mean_entropy": 2.0772047436237333,
+        "mean_max_mass": 0.3420218934987982,
+        "mean_disambig_mass": 0.0
+      },
+      "L11": {
+        "mean_mass_target": 0.0001886639494645929,
+        "mean_mass_window": 0.0007207148646117882,
+        "mean_mass_sink": 7.69329622662888e-05,
+        "mean_entropy": 1.8775419462968905,
+        "mean_max_mass": 0.41061053349326054,
+        "mean_disambig_mass": 0.0
+      },
+      "L12": {
+        "mean_mass_target": 0.00015819329608821893,
+        "mean_mass_window": 0.00045304499546925097,
+        "mean_mass_sink": 0.00018104297393694088,
+        "mean_entropy": 2.238842613697052,
+        "mean_max_mass": 0.28803093666831653,
+        "mean_disambig_mass": 0.0
+      },
+      "L13": {
+        "mean_mass_target": 0.0002677153354184725,
+        "mean_mass_window": 0.0005179716252105966,
+        "mean_mass_sink": 1.8043180488363692e-05,
+        "mean_entropy": 2.1973438730835912,
+        "mean_max_mass": 0.30506290038426714,
+        "mean_disambig_mass": 0.0
+      },
+      "L14": {
+        "mean_mass_target": 7.169990882651554e-05,
+        "mean_mass_window": 0.00022191921921908876,
+        "mean_mass_sink": 0.004206406579658166,
+        "mean_entropy": 1.6335065274437268,
+        "mean_max_mass": 0.4390026655917366,
+        "mean_disambig_mass": 0.0
+      },
+      "L15": {
+        "mean_mass_target": 0.000599749228350505,
+        "mean_mass_window": 0.0015194078993458592,
+        "mean_mass_sink": 0.00017353821793689462,
+        "mean_entropy": 1.894161514674685,
+        "mean_max_mass": 0.3999745910863082,
+        "mean_disambig_mass": 0.0
+      },
+      "L16": {
+        "mean_mass_target": 0.001735797790474057,
+        "mean_mass_window": 0.004238592696728792,
+        "mean_mass_sink": 0.001316589798411234,
+        "mean_entropy": 2.0917488780617712,
+        "mean_max_mass": 0.3346834982807438,
+        "mean_disambig_mass": 0.0
+      },
+      "L17": {
+        "mean_mass_target": 0.0009983531958543306,
+        "mean_mass_window": 0.002489992413181123,
+        "mean_mass_sink": 0.0010174691868332295,
+        "mean_entropy": 2.0650189234813054,
+        "mean_max_mass": 0.35572179495046535,
+        "mean_disambig_mass": 0.0
+      },
+      "L18": {
+        "mean_mass_target": 0.0009994101430699704,
+        "mean_mass_window": 0.0026657109232557257,
+        "mean_mass_sink": 0.00044276001755589727,
+        "mean_entropy": 1.9501526868343353,
+        "mean_max_mass": 0.37947150073945524,
+        "mean_disambig_mass": 0.0
+      },
+      "L19": {
+        "mean_mass_target": 0.012422806286972302,
+        "mean_mass_window": 0.01666019652592221,
+        "mean_mass_sink": 0.019304789422926447,
+        "mean_entropy": 1.6062171571453412,
+        "mean_max_mass": 0.49358914664636055,
+        "mean_disambig_mass": 0.0
+      },
+      "L20": {
+        "mean_mass_target": 0.005520292297781945,
+        "mean_mass_window": 0.008148343198410355,
+        "mean_mass_sink": 0.0027891864189223507,
+        "mean_entropy": 1.9685717472434043,
+        "mean_max_mass": 0.3919206125040849,
+        "mean_disambig_mass": 0.0
+      },
+      "L21": {
+        "mean_mass_target": 0.0019009611553985905,
+        "mean_mass_window": 0.003780020168419469,
+        "mean_mass_sink": 0.0007974264779087293,
+        "mean_entropy": 2.2045940474669137,
+        "mean_max_mass": 0.3173907893151045,
+        "mean_disambig_mass": 0.0
+      },
+      "L22": {
+        "mean_mass_target": 0.00025560036215467835,
+        "mean_mass_window": 0.0007085550949164343,
+        "mean_mass_sink": 0.00012379026782488996,
+        "mean_entropy": 1.4316653423259655,
+        "mean_max_mass": 0.5314958550781012,
+        "mean_disambig_mass": 0.0
+      },
+      "L23": {
+        "mean_mass_target": 0.006546617976095582,
+        "mean_mass_window": 0.011131030572812884,
+        "mean_mass_sink": 0.008833577071159174,
+        "mean_entropy": 1.6883823534846305,
+        "mean_max_mass": 0.44723937508960565,
+        "mean_disambig_mass": 0.0
+      },
+      "L24": {
+        "mean_mass_target": 0.003004473848089712,
+        "mean_mass_window": 0.010228255062611425,
+        "mean_mass_sink": 0.012878900929075409,
+        "mean_entropy": 1.878518838485082,
+        "mean_max_mass": 0.4098193363721172,
+        "mean_disambig_mass": 0.0
+      },
+      "L25": {
+        "mean_mass_target": 0.0043376421527372595,
+        "mean_mass_window": 0.016621628155674747,
+        "mean_mass_sink": 0.007549694630115292,
+        "mean_entropy": 2.0594320878883203,
+        "mean_max_mass": 0.38482807017862797,
+        "mean_disambig_mass": 0.0
+      },
+      "L26": {
+        "mean_mass_target": 0.009709579996284674,
+        "mean_mass_window": 0.03425151113444978,
+        "mean_mass_sink": 0.022996350303877384,
+        "mean_entropy": 2.559555362860362,
+        "mean_max_mass": 0.2815698762238026,
+        "mean_disambig_mass": 0.0
+      },
+      "L27": {
+        "mean_mass_target": 0.009401033605176962,
+        "mean_mass_window": 0.02517182698980226,
+        "mean_mass_sink": 0.026383338318091015,
+        "mean_entropy": 2.5101918917894364,
+        "mean_max_mass": 0.33051744564125934,
+        "mean_disambig_mass": 0.0
+      }
+    },
+    "dr_L8_15": {
+      "L00": {
+        "mean_mass_target": 0.0011503343983707958,
+        "mean_mass_window": 0.013545887880739607,
+        "mean_mass_sink": 0.0006592996071961877,
+        "mean_entropy": 1.9304116045581274,
+        "mean_max_mass": 0.5408594454079867,
+        "mean_disambig_mass": 0.0
+      },
+      "L01": {
+        "mean_mass_target": 0.0033697345344550437,
+        "mean_mass_window": 0.012762206979241455,
+        "mean_mass_sink": 0.00935236428116923,
+        "mean_entropy": 2.8355042043328287,
+        "mean_max_mass": 0.33135240751629075,
+        "mean_disambig_mass": 0.0
+      },
+      "L02": {
+        "mean_mass_target": 0.0013931470155193893,
+        "mean_mass_window": 0.00545471422564636,
+        "mean_mass_sink": 0.4904062103976806,
+        "mean_entropy": 1.900099951326847,
+        "mean_max_mass": 0.4918198954562346,
+        "mean_disambig_mass": 0.0
+      },
+      "L03": {
+        "mean_mass_target": 0.0017855070981795506,
+        "mean_mass_window": 0.009566318992995851,
+        "mean_mass_sink": 0.4191013659785191,
+        "mean_entropy": 2.1289079149564105,
+        "mean_max_mass": 0.4534565688172976,
+        "mean_disambig_mass": 0.0
+      },
+      "L04": {
+        "mean_mass_target": 0.0013037470346534974,
+        "mean_mass_window": 0.009198217702238859,
+        "mean_mass_sink": 0.5374139817555745,
+        "mean_entropy": 1.8802040263886253,
+        "mean_max_mass": 0.5368718835214774,
+        "mean_disambig_mass": 0.0
+      },
+      "L05": {
+        "mean_mass_target": 0.0006702076688888248,
+        "mean_mass_window": 0.005162183870574022,
+        "mean_mass_sink": 0.4106593712915977,
+        "mean_entropy": 2.072742471297582,
+        "mean_max_mass": 0.4431901863714059,
+        "mean_disambig_mass": 0.0
+      },
+      "L06": {
+        "mean_mass_target": 0.00033022880635719,
+        "mean_mass_window": 0.0020119245332919414,
+        "mean_mass_sink": 0.5069587154810627,
+        "mean_entropy": 1.4713490340858697,
+        "mean_max_mass": 0.5690882083276908,
+        "mean_disambig_mass": 0.0
+      },
+      "L07": {
+        "mean_mass_target": 0.001287413525652236,
+        "mean_mass_window": 0.0071355147003557325,
+        "mean_mass_sink": 0.2514266567894568,
+        "mean_entropy": 2.2275701997677486,
+        "mean_max_mass": 0.39227035760879514,
+        "mean_disambig_mass": 0.0
+      },
+      "L08": {
+        "mean_mass_target": 0.0006785402897174057,
+        "mean_mass_window": 0.004768162601427524,
+        "mean_mass_sink": 0.000407017312704833,
+        "mean_entropy": 2.078281987309456,
+        "mean_max_mass": 0.32202248126268385,
+        "mean_disambig_mass": 0.0
+      },
+      "L09": {
+        "mean_mass_target": 0.0009239867451651662,
+        "mean_mass_window": 0.00790421279707516,
+        "mean_mass_sink": 0.0020347343144159545,
+        "mean_entropy": 2.317442164619764,
+        "mean_max_mass": 0.30964481793344023,
+        "mean_disambig_mass": 0.0
+      },
+      "L10": {
+        "mean_mass_target": 0.00043685439712948693,
+        "mean_mass_window": 0.0032022544444392526,
+        "mean_mass_sink": 0.001037342734791764,
+        "mean_entropy": 1.9553828982512156,
+        "mean_max_mass": 0.42098631722231705,
+        "mean_disambig_mass": 0.0
+      },
+      "L11": {
+        "mean_mass_target": 0.00037279281599846096,
+        "mean_mass_window": 0.0064725131443492505,
+        "mean_mass_sink": 0.0049223922576658195,
+        "mean_entropy": 1.9266590724947552,
+        "mean_max_mass": 0.3998515522976716,
+        "mean_disambig_mass": 0.0
+      },
+      "L12": {
+        "mean_mass_target": 0.00014442593177711385,
+        "mean_mass_window": 0.0017255816240102225,
+        "mean_mass_sink": 0.003097021373998814,
+        "mean_entropy": 1.924654862980048,
+        "mean_max_mass": 0.38157766630252204,
+        "mean_disambig_mass": 0.0
+      },
+      "L13": {
+        "mean_mass_target": 0.00011417446115619493,
+        "mean_mass_window": 0.0005594813136671443,
+        "mean_mass_sink": 0.0001385464683777952,
+        "mean_entropy": 1.8434771434466044,
+        "mean_max_mass": 0.39704268470406534,
+        "mean_disambig_mass": 0.0
+      },
+      "L14": {
+        "mean_mass_target": 0.00022464870823676395,
+        "mean_mass_window": 0.0005008924298492327,
+        "mean_mass_sink": 0.013886215552728549,
+        "mean_entropy": 1.7424927028516928,
+        "mean_max_mass": 0.4299384025981029,
+        "mean_disambig_mass": 0.0
+      },
+      "L15": {
+        "mean_mass_target": 0.0001631099807544933,
+        "mean_mass_window": 0.0010165885224546398,
+        "mean_mass_sink": 0.0010553415480636082,
+        "mean_entropy": 1.8407921100467501,
+        "mean_max_mass": 0.4079070408642292,
+        "mean_disambig_mass": 0.0
+      },
+      "L16": {
+        "mean_mass_target": 0.00013747515066651086,
+        "mean_mass_window": 0.0009279439847544305,
+        "mean_mass_sink": 0.40524382212509713,
+        "mean_entropy": 1.6128532437980174,
+        "mean_max_mass": 0.5139446295549472,
+        "mean_disambig_mass": 0.0
+      },
+      "L17": {
+        "mean_mass_target": 0.0006927290291866939,
+        "mean_mass_window": 0.00222948709971206,
+        "mean_mass_sink": 0.5749901361142595,
+        "mean_entropy": 1.5390055184563,
+        "mean_max_mass": 0.5966075982898473,
+        "mean_disambig_mass": 0.0
+      },
+      "L18": {
+        "mean_mass_target": 0.0002517501596922974,
+        "mean_mass_window": 0.0016118984804453854,
+        "mean_mass_sink": 0.23050441418463985,
+        "mean_entropy": 1.836148222486178,
+        "mean_max_mass": 0.4676296839614709,
+        "mean_disambig_mass": 0.0
+      },
+      "L19": {
+        "mean_mass_target": 0.00037245612732959897,
+        "mean_mass_window": 0.0013339710854184735,
+        "mean_mass_sink": 0.4596367322971734,
+        "mean_entropy": 1.4263055559744438,
+        "mean_max_mass": 0.5989017710710566,
+        "mean_disambig_mass": 0.0
+      },
+      "L20": {
+        "mean_mass_target": 0.0003488075988207129,
+        "mean_mass_window": 0.0024850669947621405,
+        "mean_mass_sink": 0.23121447246832152,
+        "mean_entropy": 1.9858078762888909,
+        "mean_max_mass": 0.44402437636007863,
+        "mean_disambig_mass": 0.0
+      },
+      "L21": {
+        "mean_mass_target": 0.0011593669485030962,
+        "mean_mass_window": 0.006534976861694304,
+        "mean_mass_sink": 0.30030383638106284,
+        "mean_entropy": 2.2797123219569526,
+        "mean_max_mass": 0.37973093015452225,
+        "mean_disambig_mass": 0.0
+      },
+      "L22": {
+        "mean_mass_target": 0.0002577992955029037,
+        "mean_mass_window": 0.002001399680055253,
+        "mean_mass_sink": 0.3454313271221084,
+        "mean_entropy": 1.559514966905117,
+        "mean_max_mass": 0.5496328591307005,
+        "mean_disambig_mass": 0.0
+      },
+      "L23": {
+        "mean_mass_target": 0.0013370143898697507,
+        "mean_mass_window": 0.0044703055299275245,
+        "mean_mass_sink": 0.4828286843250195,
+        "mean_entropy": 1.7001822640001774,
+        "mean_max_mass": 0.5434498698512713,
+        "mean_disambig_mass": 0.0
+      },
+      "L24": {
+        "mean_mass_target": 0.0011903791273258928,
+        "mean_mass_window": 0.004375900238034471,
+        "mean_mass_sink": 0.5755543804417054,
+        "mean_entropy": 1.6349350900948048,
+        "mean_max_mass": 0.5823732560873032,
+        "mean_disambig_mass": 0.0
+      },
+      "L25": {
+        "mean_mass_target": 0.0010245709894862406,
+        "mean_mass_window": 0.006998710383122671,
+        "mean_mass_sink": 0.6580686530160407,
+        "mean_entropy": 1.2887483216822146,
+        "mean_max_mass": 0.7289809616903464,
+        "mean_disambig_mass": 0.0
+      },
+      "L26": {
+        "mean_mass_target": 0.002576589279478867,
+        "mean_mass_window": 0.008900282425262656,
+        "mean_mass_sink": 0.46561449773609637,
+        "mean_entropy": 2.316202451189359,
+        "mean_max_mass": 0.46413402765989303,
+        "mean_disambig_mass": 0.0
+      },
+      "L27": {
+        "mean_mass_target": 0.0034848491079840947,
+        "mean_mass_window": 0.01255221723675883,
+        "mean_mass_sink": 0.008988408793326623,
+        "mean_entropy": 3.0984677330652874,
+        "mean_max_mass": 0.19145700960109632,
+        "mean_disambig_mass": 0.0
+      }
+    },
+    "ceiling": {
+      "L00": {
+        "mean_mass_target": 0.00011879994181008829,
+        "mean_mass_window": 0.0014832838038150004,
+        "mean_mass_sink": 0.00034613291586061025,
+        "mean_entropy": 2.1263853013247718,
+        "mean_max_mass": 0.5240888214421769,
+        "mean_disambig_mass": 0.007010967823974016
+      },
+      "L01": {
+        "mean_mass_target": 0.0004585377540472977,
+        "mean_mass_window": 0.0021815108750296492,
+        "mean_mass_sink": 0.003071922639151546,
+        "mean_entropy": 3.031825089454651,
+        "mean_max_mass": 0.32822180130208534,
+        "mean_disambig_mass": 0.009850730249039874
+      },
+      "L02": {
+        "mean_mass_target": 0.00032220453790538764,
+        "mean_mass_window": 0.0014732697728716932,
+        "mean_mass_sink": 0.4910134420792262,
+        "mean_entropy": 1.9772546695669493,
+        "mean_max_mass": 0.4915293229371309,
+        "mean_disambig_mass": 0.0034500887183579227
+      },
+      "L03": {
+        "mean_mass_target": 0.0002472227943419133,
+        "mean_mass_window": 0.0022741938998206025,
+        "mean_mass_sink": 0.41228573632737003,
+        "mean_entropy": 2.17927565852801,
+        "mean_max_mass": 0.44827350810170175,
+        "mean_disambig_mass": 0.00505001302127918
+      },
+      "L04": {
+        "mean_mass_target": 0.00026533125398733165,
+        "mean_mass_window": 0.0027011809525477777,
+        "mean_mass_sink": 0.5419086735943953,
+        "mean_entropy": 1.882430923519035,
+        "mean_max_mass": 0.5412975560625394,
+        "mean_disambig_mass": 0.004104419279622865
+      },
+      "L05": {
+        "mean_mass_target": 0.00013323498324742703,
+        "mean_mass_window": 0.00199485915968341,
+        "mean_mass_sink": 0.4121789703518152,
+        "mean_entropy": 2.0653574613730115,
+        "mean_max_mass": 0.44642700664699075,
+        "mean_disambig_mass": 0.0038357707643878786
+      },
+      "L06": {
+        "mean_mass_target": 4.138648870656828e-05,
+        "mean_mass_window": 0.0003534919666225278,
+        "mean_mass_sink": 0.5060605629409353,
+        "mean_entropy": 1.486521889641881,
+        "mean_max_mass": 0.5626931141316891,
+        "mean_disambig_mass": 0.0013661940564497854
+      },
+      "L07": {
+        "mean_mass_target": 0.00011811577818438224,
+        "mean_mass_window": 0.0007528174233342118,
+        "mean_mass_sink": 0.2497981705206136,
+        "mean_entropy": 2.2567674629886945,
+        "mean_max_mass": 0.39396041251719,
+        "mean_disambig_mass": 0.0021521304957180594
+      },
+      "L08": {
+        "mean_mass_target": 0.0001426190436643271,
+        "mean_mass_window": 0.001046813395588894,
+        "mean_mass_sink": 0.4648273319875201,
+        "mean_entropy": 1.7600371112922828,
+        "mean_max_mass": 0.5066506540526946,
+        "mean_disambig_mass": 0.0016500497171652265
+      },
+      "L09": {
+        "mean_mass_target": 4.7821934854454335e-05,
+        "mean_mass_window": 0.00046320542706467904,
+        "mean_mass_sink": 0.42644543149198094,
+        "mean_entropy": 1.826551415324211,
+        "mean_max_mass": 0.46941328848401703,
+        "mean_disambig_mass": 0.0018746609626456726
+      },
+      "L10": {
+        "mean_mass_target": 0.00027700408581280794,
+        "mean_mass_window": 0.002335700843752117,
+        "mean_mass_sink": 0.3884032267246706,
+        "mean_entropy": 1.7550405379136402,
+        "mean_max_mass": 0.5524892720828454,
+        "mean_disambig_mass": 0.0030320771165437085
+      },
+      "L11": {
+        "mean_mass_target": 0.0004103353664486235,
+        "mean_mass_window": 0.003161596702774432,
+        "mean_mass_sink": 0.3238895789533853,
+        "mean_entropy": 1.8724883622924486,
+        "mean_max_mass": 0.4615201750397682,
+        "mean_disambig_mass": 0.005479972906890301
+      },
+      "L12": {
+        "mean_mass_target": 0.00019711281021510984,
+        "mean_mass_window": 0.001676534358380195,
+        "mean_mass_sink": 0.5254141422857841,
+        "mean_entropy": 1.7003563085695108,
+        "mean_max_mass": 0.5266773577034474,
+        "mean_disambig_mass": 0.0028336087097644244
+      },
+      "L13": {
+        "mean_mass_target": 5.904585619243526e-05,
+        "mean_mass_window": 0.0004104689998483124,
+        "mean_mass_sink": 0.422344642902414,
+        "mean_entropy": 1.7384504318237304,
+        "mean_max_mass": 0.4913225500533978,
+        "mean_disambig_mass": 0.0014164622309465358
+      },
+      "L14": {
+        "mean_mass_target": 0.00048576818243892223,
+        "mean_mass_window": 0.0007158114739667099,
+        "mean_mass_sink": 0.616437635148565,
+        "mean_entropy": 1.1886884826173385,
+        "mean_max_mass": 0.6378585677345594,
+        "mean_disambig_mass": 0.0020632652414853208
+      },
+      "L15": {
+        "mean_mass_target": 0.00034608725583922326,
+        "mean_mass_window": 0.0016284548981670187,
+        "mean_mass_sink": 0.35693611581775986,
+        "mean_entropy": 1.7593748973550585,
+        "mean_max_mass": 0.5356342587868372,
+        "mean_disambig_mass": 0.0028245396459874133
+      },
+      "L16": {
+        "mean_mass_target": 0.0004856115328597473,
+        "mean_mass_window": 0.003454407259158264,
+        "mean_mass_sink": 0.33266337565456827,
+        "mean_entropy": 2.1421175957719485,
+        "mean_max_mass": 0.42022944827874503,
+        "mean_disambig_mass": 0.008348584591070296
+      },
+      "L17": {
+        "mean_mass_target": 0.0010383505409028734,
+        "mean_mass_window": 0.0029801347350288175,
+        "mean_mass_sink": 0.3717966417952751,
+        "mean_entropy": 2.13803601483504,
+        "mean_max_mass": 0.44657471706469853,
+        "mean_disambig_mass": 0.00787027792733473
+      },
+      "L18": {
+        "mean_mass_target": 0.00017549195827808154,
+        "mean_mass_window": 0.0008936102601416943,
+        "mean_mass_sink": 0.14536121110897512,
+        "mean_entropy": 2.122272945344448,
+        "mean_max_mass": 0.3899235655491551,
+        "mean_disambig_mass": 0.006180195888294596
+      },
+      "L19": {
+        "mean_mass_target": 0.0005021690882556988,
+        "mean_mass_window": 0.0009072070622302893,
+        "mean_mass_sink": 0.42064447166398167,
+        "mean_entropy": 1.5972779737909635,
+        "mean_max_mass": 0.5685052271684011,
+        "mean_disambig_mass": 0.00461896356764934
+      },
+      "L20": {
+        "mean_mass_target": 0.00024462028982400835,
+        "mean_mass_window": 0.0018349562724415591,
+        "mean_mass_sink": 0.3765142066994061,
+        "mean_entropy": 1.747824795494477,
+        "mean_max_mass": 0.5645974688977003,
+        "mean_disambig_mass": 0.029849892054796025
+      },
+      "L21": {
+        "mean_mass_target": 0.0004687655946285455,
+        "mean_mass_window": 0.002727094213981521,
+        "mean_mass_sink": 0.35826048991332454,
+        "mean_entropy": 2.063766583353281,
+        "mean_max_mass": 0.47085890353967746,
+        "mean_disambig_mass": 0.018893480025387058
+      },
+      "L22": {
+        "mean_mass_target": 0.00010357252138601687,
+        "mean_mass_window": 0.001391049936575494,
+        "mean_mass_sink": 0.2986641631213327,
+        "mean_entropy": 1.6630605612198512,
+        "mean_max_mass": 0.5305186405032873,
+        "mean_disambig_mass": 0.004360089646737227
+      },
+      "L23": {
+        "mean_mass_target": 0.0003710768268500904,
+        "mean_mass_window": 0.0016470608392652746,
+        "mean_mass_sink": 0.5220509026323755,
+        "mean_entropy": 1.532719118843476,
+        "mean_max_mass": 0.6206230857471625,
+        "mean_disambig_mass": 0.007198794641475009
+      },
+      "L24": {
+        "mean_mass_target": 0.00036757774281738877,
+        "mean_mass_window": 0.0014051621993060811,
+        "mean_mass_sink": 0.5841923174137871,
+        "mean_entropy": 1.541556110282739,
+        "mean_max_mass": 0.6075583463162184,
+        "mean_disambig_mass": 0.007250713626781362
+      },
+      "L25": {
+        "mean_mass_target": 0.00017125793065285203,
+        "mean_mass_window": 0.002370997311584991,
+        "mean_mass_sink": 0.6754325199468683,
+        "mean_entropy": 1.238858628620704,
+        "mean_max_mass": 0.7476085812350114,
+        "mean_disambig_mass": 0.005676297757963767
+      },
+      "L26": {
+        "mean_mass_target": 0.0009035115921606499,
+        "mean_mass_window": 0.003973213795397897,
+        "mean_mass_sink": 0.5521709887186687,
+        "mean_entropy": 2.02318387846152,
+        "mean_max_mass": 0.5512274696429571,
+        "mean_disambig_mass": 0.01934892187399479
+      },
+      "L27": {
+        "mean_mass_target": 0.0016950196254390448,
+        "mean_mass_window": 0.006393430568956925,
+        "mean_mass_sink": 0.01157426178571768,
+        "mean_entropy": 3.1577650626500446,
+        "mean_max_mass": 0.1865951661641399,
+        "mean_disambig_mass": 0.03735111444024369
+      }
+    }
+  }
+}
